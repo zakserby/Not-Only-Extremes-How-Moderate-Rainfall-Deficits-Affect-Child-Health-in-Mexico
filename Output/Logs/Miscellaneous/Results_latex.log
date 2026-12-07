@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.12)  21 NOV 2026 15:01
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.12)  7 DEC 2026 09:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -230,240 +230,240 @@ LaTeX Warning: Reference `tab:sumstats' on page 6 undefined on input line 221.
 [6
 
 ]
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 269.
-[7
-
-
-]
-<../Output/Figures/Main/drought_map_spi.png, id=40, 1957.3125pt x 1355.0625pt>
+<../Output/Figures/Main/drought_map_spi.png, id=36, 1957.3125pt x 1355.0625pt>
 File: ../Output/Figures/Main/drought_map_spi.png Graphic file (type png)
 <use ../Output/Figures/Main/drought_map_spi.png>
-Package pdftex.def Info: ../Output/Figures/Main/drought_map_spi.png  used on input line 277.
+Package pdftex.def Info: ../Output/Figures/Main/drought_map_spi.png  used on input line 229.
 (pdftex.def)             Requested size: 375.80544pt x 260.17317pt.
-<../Output/Figures/Main/event_study_severity_bmiz.png, id=42, 542.025pt x 325.215pt>
+<../Output/Figures/Main/event_study_severity_bmiz.png, id=38, 542.025pt x 325.215pt>
 File: ../Output/Figures/Main/event_study_severity_bmiz.png Graphic file (type png)
 <use ../Output/Figures/Main/event_study_severity_bmiz.png>
-Package pdftex.def Info: ../Output/Figures/Main/event_study_severity_bmiz.png  used on input line 283.
+Package pdftex.def Info: ../Output/Figures/Main/event_study_severity_bmiz.png  used on input line 235.
 (pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
-<../Output/Figures/Main/event_study_severity_haz.png, id=43, 542.025pt x 325.215pt>
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 236.
+<../Output/Figures/Main/event_study_severity_haz.png, id=39, 542.025pt x 325.215pt>
 File: ../Output/Figures/Main/event_study_severity_haz.png Graphic file (type png)
 <use ../Output/Figures/Main/event_study_severity_haz.png>
-Package pdftex.def Info: ../Output/Figures/Main/event_study_severity_haz.png  used on input line 290.
+Package pdftex.def Info: ../Output/Figures/Main/event_study_severity_haz.png  used on input line 242.
 (pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
-[8
-
+[7
 
  <../Output/Figures/Main/drought_map_spi.png> <../Output/Figures/Main/event_study_severity_bmiz.png>]
-<../Output/Figures/Main/event_study_severity_waz.png, id=49, 542.025pt x 325.215pt>
+<../Output/Figures/Main/event_study_severity_waz.png, id=46, 542.025pt x 325.215pt>
 File: ../Output/Figures/Main/event_study_severity_waz.png Graphic file (type png)
 <use ../Output/Figures/Main/event_study_severity_waz.png>
-Package pdftex.def Info: ../Output/Figures/Main/event_study_severity_waz.png  used on input line 297.
+Package pdftex.def Info: ../Output/Figures/Main/event_study_severity_waz.png  used on input line 249.
 (pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
-<../Output/Figures/Main/event_study_severity_bmiz_all3.png, id=50, 542.025pt x 325.215pt>
-File: ../Output/Figures/Main/event_study_severity_bmiz_all3.png Graphic file (type png)
-<use ../Output/Figures/Main/event_study_severity_bmiz_all3.png>
-Package pdftex.def Info: ../Output/Figures/Main/event_study_severity_bmiz_all3.png  used on input line 304.
-(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
-[9 <../Output/Figures/Main/event_study_severity_haz.png> <../Output/Figures/Main/event_study_severity_waz.png>]
-<../Output/Figures/Main/overlap_pscore_bmiz.png, id=56, 1957.3125pt x 752.8125pt>
-File: ../Output/Figures/Main/overlap_pscore_bmiz.png Graphic file (type png)
-<use ../Output/Figures/Main/overlap_pscore_bmiz.png>
-Package pdftex.def Info: ../Output/Figures/Main/overlap_pscore_bmiz.png  used on input line 311.
-(pdftex.def)             Requested size: 375.80544pt x 144.54065pt.
-[10 <../Output/Figures/Main/event_study_severity_bmiz_all3.png> <../Output/Figures/Main/overlap_pscore_bmiz.png>]
+[8 <../Output/Figures/Main/event_study_severity_haz.png> <../Output/Figures/Main/event_study_severity_waz.png>]
 
-LaTeX Warning: Reference `tab:sumstats' on page 11 undefined on input line 422.
+LaTeX Warning: Reference `tab:sumstats' on page 9 undefined on input line 360.
+
+[9
+
+] [10]
+
+LaTeX Warning: Reference `tab:sumstats' on page 11 undefined on input line 385.
 
 [11
 
-] [12] [13
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 14 undefined on input line 512.
+LaTeX Warning: Reference `tab:oaattrrain' on page 12 undefined on input line 406.
+
+[12
+
+]
+
+LaTeX Warning: Reference `tab:oaattrrain' on page 13 undefined on input line 427.
+
+[13
+
+]
+
+LaTeX Warning: Reference `tab:oaattrbase' on page 14 undefined on input line 448.
 
 [14
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 15 undefined on input line 544.
+LaTeX Warning: Reference `tab:oaattrrain' on page 15 undefined on input line 471.
 
 [15
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 16 undefined on input line 576.
+LaTeX Warning: Reference `tab:oaattrlost' on page 16 undefined on input line 492.
 
 [16
 
-]
+] [17
 
-LaTeX Warning: Reference `tab:sumstats' on page 17 undefined on input line 613.
 
-[17
+] [18
 
-]
-
-LaTeX Warning: Reference `tab:sumstats' on page 18 undefined on input line 650.
-
-[18
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 19 undefined on input line 687.
+LaTeX Warning: Reference `tab:sumstats' on page 19 undefined on input line 630.
 
 [19
 
 ]
-<../Output/Figures/Appendix/drought_map_binary.png, id=91, 1957.3125pt x 1355.0625pt>
-File: ../Output/Figures/Appendix/drought_map_binary.png Graphic file (type png)
-<use ../Output/Figures/Appendix/drought_map_binary.png>
-Package pdftex.def Info: ../Output/Figures/Appendix/drought_map_binary.png  used on input line 695.
-(pdftex.def)             Requested size: 375.80544pt x 260.17317pt.
-<../Output/Figures/Appendix/event_study_controls.png, id=92, 542.025pt x 325.215pt>
-File: ../Output/Figures/Appendix/event_study_controls.png Graphic file (type png)
-<use ../Output/Figures/Appendix/event_study_controls.png>
-Package pdftex.def Info: ../Output/Figures/Appendix/event_study_controls.png  used on input line 701.
-(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
-<../Output/Figures/Appendix/event_study_severity_haz_all3.png, id=93, 542.025pt x 325.215pt>
-File: ../Output/Figures/Appendix/event_study_severity_haz_all3.png Graphic file (type png)
-<use ../Output/Figures/Appendix/event_study_severity_haz_all3.png>
-Package pdftex.def Info: ../Output/Figures/Appendix/event_study_severity_haz_all3.png  used on input line 708.
-(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
+
+LaTeX Warning: Reference `tab:sumstats' on page 20 undefined on input line 662.
+
 [20
 
- <../Output/Figures/Appendix/drought_map_binary.png> <../Output/Figures/Appendix/event_study_controls.png>]
-<../Output/Figures/Appendix/event_study_severity_waz_all3.png, id=99, 542.025pt x 325.215pt>
-File: ../Output/Figures/Appendix/event_study_severity_waz_all3.png Graphic file (type png)
-<use ../Output/Figures/Appendix/event_study_severity_waz_all3.png>
-Package pdftex.def Info: ../Output/Figures/Appendix/event_study_severity_waz_all3.png  used on input line 715.
-(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
-<../Output/Figures/Appendix/event_study_dry.png, id=100, 542.025pt x 325.215pt>
-File: ../Output/Figures/Appendix/event_study_dry.png Graphic file (type png)
-<use ../Output/Figures/Appendix/event_study_dry.png>
-Package pdftex.def Info: ../Output/Figures/Appendix/event_study_dry.png  used on input line 722.
-(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
-[21 <../Output/Figures/Appendix/event_study_severity_haz_all3.png> <../Output/Figures/Appendix/event_study_severity_waz_all3.png>] [22 <../Output/Figures/Appendix/event_study_dry.png>]
+]
 
-LaTeX Warning: Reference `tab:sumstats' on page 23 undefined on input line 836.
+LaTeX Warning: Reference `tab:sumstats' on page 21 undefined on input line 694.
 
+[21
 
-LaTeX Warning: Reference `tab:oa_contdid' on page 23 undefined on input line 836.
+]
+
+LaTeX Warning: Reference `tab:sumstats' on page 22 undefined on input line 731.
+
+[22
+
+]
+
+LaTeX Warning: Reference `tab:sumstats' on page 23 undefined on input line 768.
 
 [23
 
-] [24]
+]
 
-LaTeX Warning: Reference `tab:sumstats' on page 25 undefined on input line 872.
+LaTeX Warning: Reference `tab:sumstats' on page 24 undefined on input line 805.
 
+[24
+
+]
+<../Output/Figures/Appendix/drought_map_binary.png, id=102, 1957.3125pt x 1355.0625pt>
+File: ../Output/Figures/Appendix/drought_map_binary.png Graphic file (type png)
+<use ../Output/Figures/Appendix/drought_map_binary.png>
+Package pdftex.def Info: ../Output/Figures/Appendix/drought_map_binary.png  used on input line 813.
+(pdftex.def)             Requested size: 375.80544pt x 260.17317pt.
+<../Output/Figures/Appendix/event_study_controls.png, id=103, 542.025pt x 325.215pt>
+File: ../Output/Figures/Appendix/event_study_controls.png Graphic file (type png)
+<use ../Output/Figures/Appendix/event_study_controls.png>
+Package pdftex.def Info: ../Output/Figures/Appendix/event_study_controls.png  used on input line 819.
+(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
+<../Output/Figures/Appendix/event_study_severity_bmiz_all3.png, id=104, 542.025pt x 325.215pt>
+File: ../Output/Figures/Appendix/event_study_severity_bmiz_all3.png Graphic file (type png)
+<use ../Output/Figures/Appendix/event_study_severity_bmiz_all3.png>
+Package pdftex.def Info: ../Output/Figures/Appendix/event_study_severity_bmiz_all3.png  used on input line 826.
+(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
 [25
 
-]
+ <../Output/Figures/Appendix/drought_map_binary.png> <../Output/Figures/Appendix/event_study_controls.png>]
+<../Output/Figures/Appendix/event_study_severity_haz_all3.png, id=111, 542.025pt x 325.215pt>
+File: ../Output/Figures/Appendix/event_study_severity_haz_all3.png Graphic file (type png)
+<use ../Output/Figures/Appendix/event_study_severity_haz_all3.png>
+Package pdftex.def Info: ../Output/Figures/Appendix/event_study_severity_haz_all3.png  used on input line 833.
+(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
+<../Output/Figures/Appendix/event_study_severity_waz_all3.png, id=112, 542.025pt x 325.215pt>
+File: ../Output/Figures/Appendix/event_study_severity_waz_all3.png Graphic file (type png)
+<use ../Output/Figures/Appendix/event_study_severity_waz_all3.png>
+Package pdftex.def Info: ../Output/Figures/Appendix/event_study_severity_waz_all3.png  used on input line 840.
+(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
+[26 <../Output/Figures/Appendix/event_study_severity_bmiz_all3.png> <../Output/Figures/Appendix/event_study_severity_haz_all3.png>]
+<../Output/Figures/Appendix/event_study_dry.png, id=118, 542.025pt x 325.215pt>
+File: ../Output/Figures/Appendix/event_study_dry.png Graphic file (type png)
+<use ../Output/Figures/Appendix/event_study_dry.png>
+Package pdftex.def Info: ../Output/Figures/Appendix/event_study_dry.png  used on input line 847.
+(pdftex.def)             Requested size: 375.80544pt x 225.49031pt.
+<../Output/Figures/Appendix/overlap_pscore_bmiz.png, id=119, 1957.3125pt x 752.8125pt>
+File: ../Output/Figures/Appendix/overlap_pscore_bmiz.png Graphic file (type png)
+<use ../Output/Figures/Appendix/overlap_pscore_bmiz.png>
+Package pdftex.def Info: ../Output/Figures/Appendix/overlap_pscore_bmiz.png  used on input line 854.
+(pdftex.def)             Requested size: 375.80544pt x 144.54065pt.
+[27 <../Output/Figures/Appendix/event_study_severity_waz_all3.png> <../Output/Figures/Appendix/event_study_dry.png>] [28 <../Output/Figures/Appendix/overlap_pscore_bmiz.png>]
 
-LaTeX Warning: Reference `tab:sumstats' on page 26 undefined on input line 895.
+LaTeX Warning: Reference `tab:sumstats' on page 29 undefined on input line 968.
 
-[26
 
-]
-
-LaTeX Warning: Reference `tab:oaattrrain' on page 27 undefined on input line 916.
-
-[27
-
-]
-
-LaTeX Warning: Reference `tab:oaattrrain' on page 28 undefined on input line 937.
-
-[28
-
-]
-
-LaTeX Warning: Reference `tab:oaattrbase' on page 29 undefined on input line 958.
+LaTeX Warning: Reference `tab:oa_contdid' on page 29 undefined on input line 968.
 
 [29
 
-]
+] [30]
 
-LaTeX Warning: Reference `tab:oaattrrain' on page 30 undefined on input line 981.
-
-[30
-
-]
-
-LaTeX Warning: Reference `tab:oaattrlost' on page 31 undefined on input line 1002.
+LaTeX Warning: Reference `tab:sumstats' on page 31 undefined on input line 1004.
 
 [31
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 32 undefined on input line 1035.
+LaTeX Warning: Reference `tab:sumstats' on page 32 undefined on input line 1037.
 
 [32
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 33 undefined on input line 1067.
+LaTeX Warning: Reference `tab:sumstats' on page 33 undefined on input line 1069.
 
 [33
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 34 undefined on input line 1099.
+LaTeX Warning: Reference `tab:sumstats' on page 34 undefined on input line 1101.
 
 [34
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 35 undefined on input line 1131.
+LaTeX Warning: Reference `tab:sumstats' on page 35 undefined on input line 1133.
 
 [35
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 36 undefined on input line 1163.
+LaTeX Warning: Reference `tab:sumstats' on page 36 undefined on input line 1165.
 
 [36
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 37 undefined on input line 1195.
+LaTeX Warning: Reference `tab:sumstats' on page 37 undefined on input line 1197.
 
 [37
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 38 undefined on input line 1227.
+LaTeX Warning: Reference `tab:sumstats' on page 38 undefined on input line 1229.
 
 [38
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 39 undefined on input line 1259.
+LaTeX Warning: Reference `tab:sumstats' on page 39 undefined on input line 1261.
 
 [39
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 40 undefined on input line 1291.
+LaTeX Warning: Reference `tab:sumstats' on page 40 undefined on input line 1293.
 
 [40
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 41 undefined on input line 1323.
+LaTeX Warning: Reference `tab:sumstats' on page 41 undefined on input line 1325.
 
 [41
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 42 undefined on input line 1355.
+LaTeX Warning: Reference `tab:sumstats' on page 42 undefined on input line 1357.
 
 [42
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 43 undefined on input line 1387.
+LaTeX Warning: Reference `tab:sumstats' on page 43 undefined on input line 1389.
 
 [43
 
@@ -477,25 +477,25 @@ LaTeX Warning: Reference `tab:sumstats' on page 43 undefined on input line 1387.
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 48 undefined on input line 1561.
+LaTeX Warning: Reference `tab:sumstats' on page 48 undefined on input line 1563.
 
 [48
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 49 undefined on input line 1589.
+LaTeX Warning: Reference `tab:sumstats' on page 49 undefined on input line 1591.
 
 [49
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 50 undefined on input line 1616.
+LaTeX Warning: Reference `tab:sumstats' on page 50 undefined on input line 1618.
 
 [50
 
 ]
 
-LaTeX Warning: Reference `tab:sumstats' on page 51 undefined on input line 1644.
+LaTeX Warning: Reference `tab:sumstats' on page 51 undefined on input line 1646.
 
 [51
 
@@ -503,31 +503,31 @@ LaTeX Warning: Reference `tab:sumstats' on page 51 undefined on input line 1644.
 
 ]
 
-LaTeX Warning: Reference `tab:oaagedosehaz' on page 53 undefined on input line 1696.
+LaTeX Warning: Reference `tab:oaagedosehaz' on page 53 undefined on input line 1698.
 
 [53
 
 ]
 
-LaTeX Warning: Reference `tab:oaagedosehaz' on page 54 undefined on input line 1722.
+LaTeX Warning: Reference `tab:oaagedosehaz' on page 54 undefined on input line 1724.
 
 [54
 
 ]
 
-LaTeX Warning: Reference `tab:oaagedosehaz' on page 55 undefined on input line 1742.
+LaTeX Warning: Reference `tab:oaagedosehaz' on page 55 undefined on input line 1744.
 
 [55
 
 ]
 
-LaTeX Warning: Reference `tab:oaagehaz' on page 56 undefined on input line 1762.
+LaTeX Warning: Reference `tab:oaagehaz' on page 56 undefined on input line 1764.
 
 [56
 
 ]
 
-LaTeX Warning: Reference `tab:oaagehaz' on page 57 undefined on input line 1782.
+LaTeX Warning: Reference `tab:oaagehaz' on page 57 undefined on input line 1784.
 
 [57
 
@@ -542,17 +542,17 @@ LaTeX Warning: Reference `tab:oaagehaz' on page 57 undefined on input line 1782.
 <../Output/Figures/Online_Appendix/contdid_binscatter_bmiz.png, id=228, 1304.875pt x 903.375pt>
 File: ../Output/Figures/Online_Appendix/contdid_binscatter_bmiz.png Graphic file (type png)
 <use ../Output/Figures/Online_Appendix/contdid_binscatter_bmiz.png>
-Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_binscatter_bmiz.png  used on input line 1885.
+Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_binscatter_bmiz.png  used on input line 1887.
 (pdftex.def)             Requested size: 375.80544pt x 260.16629pt.
 <../Output/Figures/Online_Appendix/contdid_binscatter_haz.png, id=229, 1304.875pt x 903.375pt>
 File: ../Output/Figures/Online_Appendix/contdid_binscatter_haz.png Graphic file (type png)
 <use ../Output/Figures/Online_Appendix/contdid_binscatter_haz.png>
-Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_binscatter_haz.png  used on input line 1891.
+Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_binscatter_haz.png  used on input line 1893.
 (pdftex.def)             Requested size: 375.80544pt x 260.16629pt.
 <../Output/Figures/Online_Appendix/contdid_binscatter_waz.png, id=230, 1304.875pt x 903.375pt>
 File: ../Output/Figures/Online_Appendix/contdid_binscatter_waz.png Graphic file (type png)
 <use ../Output/Figures/Online_Appendix/contdid_binscatter_waz.png>
-Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_binscatter_waz.png  used on input line 1897.
+Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_binscatter_waz.png  used on input line 1899.
 (pdftex.def)             Requested size: 375.80544pt x 260.16629pt.
 [60
 
@@ -561,18 +561,18 @@ Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_binscatter_wa
 <../Output/Figures/Online_Appendix/contdid_att_clustered_bmiz.png, id=236, 1304.875pt x 903.375pt>
 File: ../Output/Figures/Online_Appendix/contdid_att_clustered_bmiz.png Graphic file (type png)
 <use ../Output/Figures/Online_Appendix/contdid_att_clustered_bmiz.png>
-Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_att_clustered_bmiz.png  used on input line 1903.
+Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_att_clustered_bmiz.png  used on input line 1905.
 (pdftex.def)             Requested size: 375.80544pt x 260.16629pt.
 <../Output/Figures/Online_Appendix/contdid_att_clustered_haz.png, id=237, 1304.875pt x 903.375pt>
 File: ../Output/Figures/Online_Appendix/contdid_att_clustered_haz.png Graphic file (type png)
 <use ../Output/Figures/Online_Appendix/contdid_att_clustered_haz.png>
-Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_att_clustered_haz.png  used on input line 1909.
+Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_att_clustered_haz.png  used on input line 1911.
 (pdftex.def)             Requested size: 375.80544pt x 260.16629pt.
 [61 <../Output/Figures/Online_Appendix/contdid_binscatter_waz.png> <../Output/Figures/Online_Appendix/contdid_att_clustered_bmiz.png>]
 <../Output/Figures/Online_Appendix/contdid_att_clustered_waz.png, id=244, 1304.875pt x 903.375pt>
 File: ../Output/Figures/Online_Appendix/contdid_att_clustered_waz.png Graphic file (type png)
 <use ../Output/Figures/Online_Appendix/contdid_att_clustered_waz.png>
-Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_att_clustered_waz.png  used on input line 1915.
+Package pdftex.def Info: ../Output/Figures/Online_Appendix/contdid_att_clustered_waz.png  used on input line 1917.
 (pdftex.def)             Requested size: 375.80544pt x 260.16629pt.
 [62 <../Output/Figures/Online_Appendix/contdid_att_clustered_haz.png> <../Output/Figures/Online_Appendix/contdid_att_clustered_waz.png>] (./Results.aux)
  ***********
@@ -585,14 +585,14 @@ LaTeX Warning: There were undefined references.
  ) 
 Here is how much of TeX's memory you used:
  3612 strings out of 468958
- 69219 string characters out of 5453336
- 546928 words of memory out of 5000000
+ 69275 string characters out of 5453336
+ 546938 words of memory out of 5000000
  32823 multiletter control sequences out of 15000+600000
  634043 words of font info for 58 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  57i,12n,65p,1210b,469s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></Users/zakserby/Library/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb>
-Output written on Results.pdf (62 pages, 1692850 bytes).
+Output written on Results.pdf (62 pages, 1692373 bytes).
 PDF statistics:
  315 PDF objects out of 1000 (max. 8388607)
  185 compressed objects within 2 object streams

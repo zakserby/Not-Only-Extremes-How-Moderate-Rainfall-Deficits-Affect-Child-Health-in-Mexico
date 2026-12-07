@@ -488,8 +488,7 @@ foreach v in haz waz bmiz {
         yline(0, lpattern(dash) lcolor(gs8)) ///
         xtitle("Event time (wave)") ytitle("Coefficient") ///
         legend(order(2 "Moderately dry (-1.5 < z <= -1)" 4 "Severely dry or worse (z <= -1.5)") pos(6) row(1))
-    local f = cond("`v'" == "bmiz", "Main", "Appendix")
-    graph export "$out_figs/`f'/event_study_severity_`v'_all3.png", replace
+    graph export "$out_figs/Appendix/event_study_severity_`v'_all3.png", replace
     restore
 }
 

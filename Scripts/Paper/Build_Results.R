@@ -142,11 +142,10 @@ figure_block <- function(sub, name) {
 }
 
 # The figures in each folder: Main (paper), Appendix (appendix in the paper) and Online_Appendix
-main_figs <- c("drought_map_spi.png", "event_study_severity_bmiz.png", "event_study_severity_haz.png", "event_study_severity_waz.png",
-               "event_study_severity_bmiz_all3.png", "overlap_pscore_bmiz.png")
+main_figs <- c("drought_map_spi.png", "event_study_severity_bmiz.png", "event_study_severity_haz.png", "event_study_severity_waz.png")
 app_figs <- c("drought_map_binary.png", "event_study_controls.png",
-              "event_study_severity_haz_all3.png", "event_study_severity_waz_all3.png",
-              "event_study_dry.png")
+              "event_study_severity_bmiz_all3.png", "event_study_severity_haz_all3.png", "event_study_severity_waz_all3.png",
+              "event_study_dry.png", "overlap_pscore_bmiz.png")
 online_figs <- c("contdid_binscatter_bmiz.png", "contdid_binscatter_haz.png", "contdid_binscatter_waz.png", "contdid_att_clustered_bmiz.png", "contdid_att_clustered_haz.png", "contdid_att_clustered_waz.png")
 
 #===============================================================================
@@ -167,10 +166,11 @@ tex <- c("\\documentclass[12pt]{article}", "\\usepackage[margin=1in]{geometry}",
          table_body(paste(dir$tables,"/Main/summary_stats_did_table.tex",sep="")), "",
          "\\clearpage", "\\subsection*{Regression Results}", "",
          table_body(paste(dir$tables,"/Main/regression_tables_main.tex",sep="")), "",
-         "\\clearpage", table_body(paste(dir$tables,"/Main/balance_table.tex",sep="")), "",
          "\\clearpage", unlist(lapply(main_figs, function(f) figure_block("Main", f))),
          "\\clearpage", "\\section*{Appendix}", "",
          table_body(paste(dir$tables,"/Appendix/summary_stats_model3_table.tex",sep="")), "",
+         "\\clearpage", table_body(paste(dir$tables,"/Appendix/attrition_tables.tex",sep="")), "",
+         "\\clearpage", table_body(paste(dir$tables,"/Appendix/balance_table.tex",sep="")), "",
          "\\clearpage", table_body(paste(dir$tables,"/Appendix/regression_tables_appendix.tex",sep="")), "",
          "\\clearpage", unlist(lapply(app_figs, function(f) figure_block("Appendix", f))),
          "\\clearpage", "\\section*{Online Appendix}", "",

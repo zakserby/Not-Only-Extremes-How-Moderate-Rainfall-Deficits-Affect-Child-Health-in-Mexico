@@ -223,54 +223,6 @@ fixed effects, children in singleton cells are dropped, and standard errors are 
 \endgroup
 
 \clearpage
-\begin{landscape}
-\begin{table}[!h]
-\centering
-\caption{Dose Groups and Baseline Characteristics, BMIZ Sample}
-\begingroup
-\footnotesize
-\hyphenpenalty=10000
-\exhyphenpenalty=10000
-\renewcommand{\arraystretch}{0.86}
-\setlength{\tabcolsep}{1.5pt}
-\resizebox{\linewidth}{!}{%
-\begin{tabular}{l*{16}{>{\centering\arraybackslash}p{2.2cm}}}
-\toprule
-            &         (1)         &         (2)         &         (3)         &         (4)         &         (5)         &         (6)         &         (7)         &         (8)         &         (9)         &        (10)         &        (11)         &        (12)         &        (13)         &        (14)         &        (15)         &        (16)         \\
-            & Electricity         &  Good floor         &   Good roof         &Enough ventilation         &Rooms per person         &Log expenditure         &Expenditure (pesos)         &       Rural         &    PROGRESA         & Remittances         &        Male         &         Age         &Fully vaccinated         &Mother's height (cm)         &Mother's schooling         &Mother's age at birth         \\
-\midrule
-Moderately dry&      -0.048\sym{*}  &      -0.038         &      -0.048         &       0.101\sym{*}  &      -0.026         &      -0.078         &     293.396         &       0.038         &       0.095         &      -0.087\sym{*}  &       0.018         &      -0.146         &       0.034         &       0.526         &      -0.600         &       0.818         \\
-            &     (0.028)         &     (0.074)         &     (0.060)         &     (0.053)         &     (0.027)         &     (0.168)         &   (628.937)         &     (0.165)         &     (0.094)         &     (0.049)         &     (0.025)         &     (0.160)         &     (0.054)         &     (1.051)         &     (0.641)         &     (0.507)         \\
-Severely dry or worse&      -0.011         &       0.104\sym{**} &       0.065         &       0.080         &       0.071\sym{**} &       0.204         &     433.654         &      -0.257\sym{*}  &      -0.120\sym{**} &      -0.087\sym{*}  &      -0.012         &       0.169         &       0.074         &       0.575         &       1.181\sym{**} &       0.100         \\
-            &     (0.010)         &     (0.042)         &     (0.074)         &     (0.069)         &     (0.033)         &     (0.163)         &   (590.207)         &     (0.134)         &     (0.059)         &     (0.045)         &     (0.029)         &     (0.228)         &     (0.054)         &     (1.610)         &     (0.528)         &     (0.537)         \\
-
-\addlinespace[3pt]Observations&       1,914         &       1,914         &       1,914         &       1,899         &       1,911         &       1,886         &       1,886         &       1,914         &       1,870         &       1,734         &       2,300         &       2,300         &       2,184         &       2,172         &       2,199         &       2,219         \\
-Mean of dep. var.&       0.981         &       0.828         &       0.808         &       0.565         &       0.385         &       6.514         &    1302.934         &       0.466         &       0.228         &       0.369         &       0.494         &       5.918         &       0.482         &     154.329         &       7.190         &      26.386         \\
-Fixed effects & \multicolumn{16}{c}{None}\\
-\addlinespace[8pt]
-\toprule
-            &        (17)         &        (18)         &        (19)         &        (20)         &        (21)         &        (22)         &        (23)         &        (24)         &        (25)         &        (26)         &        (27)         &        (28)         &        (29)         &        (30)         &        (31)         \\
-            &Mother employed         &Father's height (cm)         &Father's schooling         &Father's age at birth         &Father employed         & Birth order         &Oldest child         &Birth weight (kg)         &Born at home         &Weeks breastfed         &Iron in pregnancy         &   Premature         &        BMIZ         &Long-run rain mean         &Long-run rain SD         \\
-\midrule
-Moderately dry&       0.021         &      -0.467         &      -0.487         &       1.152\sym{*}  &       0.007         &       0.030         &      -0.027         &      -0.010         &       0.085         &      -1.959         &      -0.035         &       0.013         &       0.007         &     123.123         &       1.368         \\
-            &     (0.041)         &     (1.028)         &     (0.645)         &     (0.587)         &     (0.016)         &     (0.258)         &     (0.038)         &     (0.049)         &     (0.085)         &     (3.837)         &     (0.072)         &     (0.022)         &     (0.158)         &   (133.660)         &    (22.653)         \\
-Severely dry or worse&       0.071         &       0.310         &       0.852         &      -0.073         &       0.021         &      -0.345\sym{*}  &       0.034         &       0.003         &      -0.103\sym{***}&     -11.307\sym{***}&       0.124\sym{**} &       0.006         &       0.178         &     195.378\sym{**} &       2.366         \\
-            &     (0.060)         &     (1.432)         &     (0.657)         &     (0.780)         &     (0.015)         &     (0.206)         &     (0.034)         &     (0.048)         &     (0.027)         &     (3.017)         &     (0.049)         &     (0.030)         &     (0.120)         &    (89.347)         &    (17.421)         \\
-
-\addlinespace[3pt]Observations&       2,199         &       1,527         &       1,820         &       1,884         &       1,824         &       1,640         &       1,640         &       1,496         &       1,823         &       1,611         &       1,621         &       1,617         &       2,300         &       2,300         &       2,300         \\
-Mean of dep. var.&       0.288         &     166.426         &       7.398         &      29.894         &       0.958         &       2.551         &       0.359         &       3.254         &       0.111         &      33.460         &       0.745         &       0.140         &       0.354         &     723.185         &     123.855         \\
-Fixed effects & \multicolumn{15}{c}{None}\\
-\bottomrule
-\end{tabular}}
-\endgroup
-\par\vspace{6pt}\parbox{\linewidth}{\scriptsize \textit{Notes:} The sample is the 2,300 children in the BMIZ discrete-dose regressions. Each column regresses a baseline characteristic on indicators for moderately dry (\ensuremath{-1.5<z\le -1}) and severely dry or worse (\ensuremath{z\le -1.5}) municipalities. Each coefficient is the mean difference in the characteristic between children in that dry dose group and children in the near-normal dose group (\ensuremath{-1<z<1}).
-Columns 1--10 are from MxFLS-1 (2002) and columns 11--29 from MxFLS-2 (2005). Of particular interest are the measures of household poverty. Expenditure per person is a proxy for income and is shown in logs and in 2002 pesos per month. PROGRESA equals 1 if any household member was in the program in the last 12 months, which marks the household as poor by the program's targeting. The dwelling characteristics also reflect household poverty.
-Long-run rainfall is the municipality's 1981--2004 May--October mean and SD in millimeters. The table has no fixed effects because the discrete-dose regressions use each child's 2005-to-2009 change without fixed effects or covariates. Standard errors clustered by 2005 municipality are in parentheses. Wild cluster bootstrap p-values are not reported.
-\mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}
-\end{table}
-\end{landscape}
-
-\clearpage
 \begin{figure}[H]
 \centering
 \caption{2009 Rainfall by Municipality, Dose Levels}
@@ -296,20 +248,6 @@ Long-run rainfall is the municipality's 1981--2004 May--October mean and SD in m
 \caption{Event Study by Dose Level, Weight-for-Age, Discrete Dose}
 \includegraphics[width=0.8\textwidth]{event_study_severity_waz.png}
 \par\parbox{0.8\textwidth}{\scriptsize \textit{Notes:} Moderately dry and severely dry or worse compared with near-normal. The 2009 coefficients are the same as in the discrete-dose table. Here I include both the 2002 lead and the 2009 coefficient. Similar to the discrete-dose table, there are no controls. Included are child and survey wave fixed effects. 2005 is the reference wave. 95\% confidence intervals use standard errors clustered by 2005 municipality.}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\caption{Event Study by Dose Level, BMI-for-Age, Discrete Dose, Children in All Three Waves}
-\includegraphics[width=0.8\textwidth]{event_study_severity_bmiz_all3.png}
-\par\parbox{0.8\textwidth}{\scriptsize \textit{Notes:} Moderately dry and severely dry or worse compared with near-normal. The sample is the children in the discrete-dose table who were measured in all three survey waves, so the 2002 lead and the 2009 coefficient come from the same children. Similar to the discrete-dose table, there are no controls. Included are child and survey wave fixed effects. 2005 is the reference wave. 95\% confidence intervals use standard errors clustered by 2005 municipality.}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\caption{Overlap of Baseline Characteristics, BMI-for-Age, Dose Groups}
-\includegraphics[width=0.8\textwidth]{overlap_pscore_bmiz.png}
-\par\parbox{0.8\textwidth}{\scriptsize \textit{Notes:} The sample is the children in the discrete-dose regressions. Kernel densities of the propensity score. That is, the predicted probability of being in the dry dose group from a logit on baseline characteristics. Baseline characteristics are the 2002 household controls (electricity, floor, roof, ventilation, rooms per person, log expenditure per person, rural) and the 2005 child and mother controls (sex, full vaccination, mother's height, schooling, age at birth, and employment), and the child's age. Missing values are set to the sample mean and flagged with an indicator. Each panel compares one dry dose group with near-normal (\ensuremath{-1<z<1}) and is estimated separately. Moderately dry is \ensuremath{-1.5<z\le -1}, and severely dry or worse is \ensuremath{z\le -1.5}. In each box, children and mean score are shown as dry dose group/near-normal. Outside support is the number of dry dose group children whose score lies below the lowest or above the highest near-normal score.}
 \end{figure}
 
 \clearpage
@@ -422,6 +360,186 @@ Drought is May--October CHIRPS rainfall, the maize growing season (Jessoe, Manni
 Rural is a locality under 2,500 inhabitants (INEGI 2024).}\\
 \end{longtable}
 \endgroup
+
+\clearpage
+\clearpage
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{0.86}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{l*{3}{c}}
+\caption{Effects of the 2009 Rainfall Deficit on Attrition, Discrete Dose}\\
+\toprule
+ & HAZ & WAZ & BMIZ\\
+            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\midrule
+Moderately dry (\ensuremath{-1.5<z\le -1})&      -0.023         &      -0.024         &      -0.011         \\
+            &     (0.044)         &     (0.045)         &     (0.044)         \\
+Severely dry or worse (\ensuremath{z\le -1.5})&      -0.029         &       0.045         &      -0.035         \\
+            &     (0.038)         &     (0.043)         &     (0.038)         \\
+\midrule
+Mean attrition&       0.319         &       0.426         &       0.320         \\
+Children    &       3,451         &       1,821         &       3,384         \\
+\bottomrule
+\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} Each column regresses an indicator for attrition on the treatment. Each coefficient is the difference in the probability of attrition between children in that rainfall group and children in near-normal municipalities. Attrition equals 1 if the child is not in the 2009 estimation sample. The table compares moderately dry and severely dry or worse with near-normal (\ensuremath{-1<z<1}) municipalities. The sample omits children in wet municipalities (z of 1 or above). Specifically, children in the sample meet the regression sample rules in MxFLS-2 (2005). That is, they are aged 15 or younger for HAZ and BMIZ and 10 or younger for WAZ in both survey waves, have a 2005 municipality, and were not measured in MxFLS-3 before November 2009, for the same reason as in Table~\ref{tab:sumstats}. Children who aged out are not counted as attrition. There are no fixed effects or controls. Standard errors clustered by 2005 municipality are in parentheses. Wild cluster bootstrap p-values are not reported. \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
+\end{longtable}
+\endgroup
+\clearpage
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{0.86}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{l*{3}{c}}
+\caption{Effects of the 2009 Rainfall Deficit on Attrition, Binary DID}\\
+\toprule
+ & HAZ & WAZ & BMIZ\\
+            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\midrule
+Drought     &      -0.034         &       0.004         &      -0.027         \\
+            &     (0.032)         &     (0.034)         &     (0.032)         \\
+\midrule
+Mean attrition&       0.320         &       0.428         &       0.321         \\
+Children    &       3,582         &       1,895         &       3,511         \\
+\bottomrule
+\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} See Table~\ref{tab:oaattrrain} notes. The coefficient is the difference in the probability of attrition between children in drought and non-drought municipalities. This specification includes wet municipalities (z of 1 or above) and uses the binary drought instead of the dose groups. Drought is May--October 2009 CHIRPS rainfall below the municipality's 1981--2004 20th percentile (Shah and Steinberg 2017). \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
+\end{longtable}
+\endgroup
+\clearpage
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{0.86}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{l*{3}{c}}
+\caption{Baseline Outcomes of Attrited and Non-Attrited Children, Discrete Dose}\\
+\toprule
+ & HAZ & WAZ & BMIZ\\
+            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\midrule
+Attrited    &       0.074         &       0.167\sym{**} &       0.082         \\
+            &     (0.069)         &     (0.071)         &     (0.062)         \\
+\midrule
+Mean of 2005 outcome&      -0.557         &      -0.227         &       0.381         \\
+Children    &       3,451         &       1,821         &       3,384         \\
+\bottomrule
+\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} This table tests whether the children lost to attrition differ at baseline from those who stay. Each column regresses the 2005 WHO z-score on an indicator for attrition, for all children. Attrition equals 1 if the child is not in the 2009 estimation sample. The sample is as in Table~\ref{tab:oaattrrain}. The treatment does not enter. The dose and binary versions differ only in that the discrete-dose version excludes children in wet municipalities (z of 1 or above). There are no fixed effects or controls. Standard errors clustered by 2005 municipality are in parentheses. Wild cluster bootstrap p-values are not reported. \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
+\end{longtable}
+\endgroup
+\clearpage
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{0.86}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{l*{3}{c}}
+\caption{Baseline Outcomes of Attrited and Non-Attrited Children, Binary DID}\\
+\toprule
+ & HAZ & WAZ & BMIZ\\
+            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\midrule
+Attrited    &       0.101         &       0.188\sym{***}&       0.091         \\
+            &     (0.071)         &     (0.071)         &     (0.060)         \\
+\midrule
+Mean of 2005 outcome&      -0.565         &      -0.236         &       0.385         \\
+Children    &       3,582         &       1,895         &       3,511         \\
+\bottomrule
+\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} See Table~\ref{tab:oaattrbase} notes. This version includes children in wet municipalities. \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
+\end{longtable}
+\endgroup
+\clearpage
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{0.86}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{l*{3}{c}}
+\caption{Baseline Outcomes of Children Lost to Attrition, Discrete Dose}\\
+\toprule
+ & HAZ & WAZ & BMIZ\\
+            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\midrule
+Moderately dry (\ensuremath{-1.5<z\le -1})&       0.061         &      -0.196         &       0.083         \\
+            &     (0.162)         &     (0.160)         &     (0.159)         \\
+Severely dry or worse (\ensuremath{z\le -1.5})&       0.290\sym{*}  &      -0.046         &       0.073         \\
+            &     (0.152)         &     (0.131)         &     (0.134)         \\
+\midrule
+Mean of 2005 outcome&      -0.507         &      -0.131         &       0.436         \\
+Children    &       1,100         &         776         &       1,084         \\
+\bottomrule
+\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} This table tests whether the children lost to attrition from moderately dry and severely dry or worse municipalities differ at baseline from those lost from near-normal (\ensuremath{-1<z<1}) municipalities. It keeps only the children lost to attrition, without children in wet municipalities (z of 1 or above). Each column regresses their 2005 WHO z-score on the treatment. The sample is as in Table~\ref{tab:oaattrrain}. There are no fixed effects or controls. Standard errors clustered by 2005 municipality are in parentheses. Wild cluster bootstrap p-values are not reported. \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
+\end{longtable}
+\endgroup
+\clearpage
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{0.86}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{l*{3}{c}}
+\caption{Baseline Outcomes of Children Lost to Attrition, Binary DID}\\
+\toprule
+ & HAZ & WAZ & BMIZ\\
+            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
+\midrule
+Drought     &       0.140         &      -0.104         &       0.064         \\
+            &     (0.122)         &     (0.113)         &     (0.112)         \\
+\midrule
+Mean of 2005 outcome&      -0.496         &      -0.128         &       0.446         \\
+Children    &       1,146         &         811         &       1,128         \\
+\bottomrule
+\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} See Table~\ref{tab:oaattrlost} notes. This version compares the children lost to attrition from drought municipalities with those lost from all other municipalities, including wet ones. Drought is May--October 2009 CHIRPS rainfall below the municipality's 1981--2004 20th percentile (Shah and Steinberg 2017). \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
+\end{longtable}
+\endgroup
+
+\clearpage
+\begin{landscape}
+\begin{table}[!h]
+\centering
+\caption{Dose Groups and Baseline Characteristics, BMIZ Sample}
+\begingroup
+\footnotesize
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\renewcommand{\arraystretch}{0.86}
+\setlength{\tabcolsep}{1.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{l*{16}{>{\centering\arraybackslash}p{2.2cm}}}
+\toprule
+            &         (1)         &         (2)         &         (3)         &         (4)         &         (5)         &         (6)         &         (7)         &         (8)         &         (9)         &        (10)         &        (11)         &        (12)         &        (13)         &        (14)         &        (15)         &        (16)         \\
+            & Electricity         &  Good floor         &   Good roof         &Enough ventilation         &Rooms per person         &Log expenditure         &Expenditure (pesos)         &       Rural         &    PROGRESA         & Remittances         &        Male         &         Age         &Fully vaccinated         &Mother's height (cm)         &Mother's schooling         &Mother's age at birth         \\
+\midrule
+Moderately dry&      -0.048\sym{*}  &      -0.038         &      -0.048         &       0.101\sym{*}  &      -0.026         &      -0.078         &     293.396         &       0.038         &       0.095         &      -0.087\sym{*}  &       0.018         &      -0.146         &       0.034         &       0.526         &      -0.600         &       0.818         \\
+            &     (0.028)         &     (0.074)         &     (0.060)         &     (0.053)         &     (0.027)         &     (0.168)         &   (628.937)         &     (0.165)         &     (0.094)         &     (0.049)         &     (0.025)         &     (0.160)         &     (0.054)         &     (1.051)         &     (0.641)         &     (0.507)         \\
+Severely dry or worse&      -0.011         &       0.104\sym{**} &       0.065         &       0.080         &       0.071\sym{**} &       0.204         &     433.654         &      -0.257\sym{*}  &      -0.120\sym{**} &      -0.087\sym{*}  &      -0.012         &       0.169         &       0.074         &       0.575         &       1.181\sym{**} &       0.100         \\
+            &     (0.010)         &     (0.042)         &     (0.074)         &     (0.069)         &     (0.033)         &     (0.163)         &   (590.207)         &     (0.134)         &     (0.059)         &     (0.045)         &     (0.029)         &     (0.228)         &     (0.054)         &     (1.610)         &     (0.528)         &     (0.537)         \\
+
+\addlinespace[3pt]Observations&       1,914         &       1,914         &       1,914         &       1,899         &       1,911         &       1,886         &       1,886         &       1,914         &       1,870         &       1,734         &       2,300         &       2,300         &       2,184         &       2,172         &       2,199         &       2,219         \\
+Mean of dep. var.&       0.981         &       0.828         &       0.808         &       0.565         &       0.385         &       6.514         &    1302.934         &       0.466         &       0.228         &       0.369         &       0.494         &       5.918         &       0.482         &     154.329         &       7.190         &      26.386         \\
+Fixed effects & \multicolumn{16}{c}{None}\\
+\addlinespace[8pt]
+\toprule
+            &        (17)         &        (18)         &        (19)         &        (20)         &        (21)         &        (22)         &        (23)         &        (24)         &        (25)         &        (26)         &        (27)         &        (28)         &        (29)         &        (30)         &        (31)         \\
+            &Mother employed         &Father's height (cm)         &Father's schooling         &Father's age at birth         &Father employed         & Birth order         &Oldest child         &Birth weight (kg)         &Born at home         &Weeks breastfed         &Iron in pregnancy         &   Premature         &        BMIZ         &Long-run rain mean         &Long-run rain SD         \\
+\midrule
+Moderately dry&       0.021         &      -0.467         &      -0.487         &       1.152\sym{*}  &       0.007         &       0.030         &      -0.027         &      -0.010         &       0.085         &      -1.959         &      -0.035         &       0.013         &       0.007         &     123.123         &       1.368         \\
+            &     (0.041)         &     (1.028)         &     (0.645)         &     (0.587)         &     (0.016)         &     (0.258)         &     (0.038)         &     (0.049)         &     (0.085)         &     (3.837)         &     (0.072)         &     (0.022)         &     (0.158)         &   (133.660)         &    (22.653)         \\
+Severely dry or worse&       0.071         &       0.310         &       0.852         &      -0.073         &       0.021         &      -0.345\sym{*}  &       0.034         &       0.003         &      -0.103\sym{***}&     -11.307\sym{***}&       0.124\sym{**} &       0.006         &       0.178         &     195.378\sym{**} &       2.366         \\
+            &     (0.060)         &     (1.432)         &     (0.657)         &     (0.780)         &     (0.015)         &     (0.206)         &     (0.034)         &     (0.048)         &     (0.027)         &     (3.017)         &     (0.049)         &     (0.030)         &     (0.120)         &    (89.347)         &    (17.421)         \\
+
+\addlinespace[3pt]Observations&       2,199         &       1,527         &       1,820         &       1,884         &       1,824         &       1,640         &       1,640         &       1,496         &       1,823         &       1,611         &       1,621         &       1,617         &       2,300         &       2,300         &       2,300         \\
+Mean of dep. var.&       0.288         &     166.426         &       7.398         &      29.894         &       0.958         &       2.551         &       0.359         &       3.254         &       0.111         &      33.460         &       0.745         &       0.140         &       0.354         &     723.185         &     123.855         \\
+Fixed effects & \multicolumn{15}{c}{None}\\
+\bottomrule
+\end{tabular}}
+\endgroup
+\par\vspace{6pt}\parbox{\linewidth}{\scriptsize \textit{Notes:} The sample is the 2,300 children in the BMIZ discrete-dose regressions. Each column regresses a baseline characteristic on indicators for moderately dry (\ensuremath{-1.5<z\le -1}) and severely dry or worse (\ensuremath{z\le -1.5}) municipalities. Each coefficient is the mean difference in the characteristic between children in that dry dose group and children in the near-normal dose group (\ensuremath{-1<z<1}).
+Columns 1--10 are from MxFLS-1 (2002) and columns 11--29 from MxFLS-2 (2005). Of particular interest are the measures of household poverty. Expenditure per person is a proxy for income and is shown in logs and in 2002 pesos per month. PROGRESA equals 1 if any household member was in the program in the last 12 months, which marks the household as poor by the program's targeting. The dwelling characteristics also reflect household poverty.
+Long-run rainfall is the municipality's 1981--2004 May--October mean and SD in millimeters. The table has no fixed effects because the discrete-dose regressions use each child's 2005-to-2009 change without fixed effects or covariates. Standard errors clustered by 2005 municipality are in parentheses. Wild cluster bootstrap p-values are not reported.
+\mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}
+\end{table}
+\end{landscape}
 
 \clearpage
 \begingroup
@@ -704,6 +822,13 @@ Baseline controls are interacted with wave to allow different trends by pre-trea
 
 \begin{figure}[H]
 \centering
+\caption{Event Study by Dose Level, BMI-for-Age, Discrete Dose, Children in All Three Waves}
+\includegraphics[width=0.8\textwidth]{event_study_severity_bmiz_all3.png}
+\par\parbox{0.8\textwidth}{\scriptsize \textit{Notes:} Moderately dry and severely dry or worse compared with near-normal. The sample is the children in the discrete-dose table who were measured in all three survey waves, so the 2002 lead and the 2009 coefficient come from the same children. Similar to the discrete-dose table, there are no controls. Included are child and survey wave fixed effects. 2005 is the reference wave. 95\% confidence intervals use standard errors clustered by 2005 municipality.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
 \caption{Event Study by Dose Level, Height-for-Age, Discrete Dose, Children in All Three Waves}
 \includegraphics[width=0.8\textwidth]{event_study_severity_haz_all3.png}
 \par\parbox{0.8\textwidth}{\scriptsize \textit{Notes:} Moderately dry and severely dry or worse compared with near-normal. The sample is the children in the discrete-dose table who were measured in all three survey waves, so the 2002 lead and the 2009 coefficient come from the same children. Similar to the discrete-dose table, there are no controls. Included are child and survey wave fixed effects. 2005 is the reference wave. 95\% confidence intervals use standard errors clustered by 2005 municipality.}
@@ -721,6 +846,13 @@ Baseline controls are interacted with wave to allow different trends by pre-trea
 \caption{Event Study for Pooled Dry, All Outcomes, Discrete Dose}
 \includegraphics[width=0.8\textwidth]{event_study_dry.png}
 \par\parbox{0.8\textwidth}{\scriptsize \textit{Notes:} Dry ($z \le -1$) compared with near-normal, pooling the moderately dry and severely dry or worse dose groups. The figure looks at pre-trends for the pooled dry estimates in the discrete-dose table. Similar to the discrete-dose table, there are no controls. Included are child and survey wave fixed effects. 2005 is the reference wave. 95\% confidence intervals use standard errors clustered by 2005 municipality. HAZ, WAZ and BMIZ are shown together.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Overlap of Baseline Characteristics, BMI-for-Age, Dose Groups}
+\includegraphics[width=0.8\textwidth]{overlap_pscore_bmiz.png}
+\par\parbox{0.8\textwidth}{\scriptsize \textit{Notes:} The sample is the children in the discrete-dose regressions. Kernel densities of the propensity score. That is, the predicted probability of being in the dry dose group from a logit on baseline characteristics. Baseline characteristics are the 2002 household controls (electricity, floor, roof, ventilation, rooms per person, log expenditure per person, rural) and the 2005 child and mother controls (sex, full vaccination, mother's height, schooling, age at birth, and employment), and the child's age. Missing values are set to the sample mean and flagged with an indicator. Each panel compares one dry dose group with near-normal (\ensuremath{-1<z<1}) and is estimated separately. Moderately dry is \ensuremath{-1.5<z\le -1}, and severely dry or worse is \ensuremath{z\le -1.5}. In each box, children and mean score are shown as dry dose group/near-normal. Outside support is the number of dry dose group children whose score lies below the lowest or above the highest near-normal score.}
 \end{figure}
 
 \clearpage
@@ -870,136 +1002,6 @@ children in all three waves. For children not measured in a later wave, I estima
 since MxFLS-3 interviews ran over several years. Children not in MxFLS-3 or whose birth date does not match their reported age get their last measured age plus the median gap between waves.
 This gap is 4 years from 2005 to 2009 and 8 years from 2002 to 2009. Among children measured in both waves, 92 and 86 percent of gaps are within a year of the median.
 A one-year error only matters for children near the age cutoff. This way, children who simply aged out are not counted as attrition.}\\
-\end{longtable}
-\endgroup
-\clearpage
-\begingroup
-\footnotesize
-\renewcommand{\arraystretch}{0.86}
-\setlength{\tabcolsep}{4pt}
-\setlength{\LTcapwidth}{\textwidth}
-\begin{longtable}{l*{3}{c}}
-\caption{Effects of the 2009 Rainfall Deficit on Attrition, Discrete Dose}\\
-\toprule
- & HAZ & WAZ & BMIZ\\
-            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
-\midrule
-Moderately dry (\ensuremath{-1.5<z\le -1})&      -0.023         &      -0.024         &      -0.011         \\
-            &     (0.044)         &     (0.045)         &     (0.044)         \\
-Severely dry or worse (\ensuremath{z\le -1.5})&      -0.029         &       0.045         &      -0.035         \\
-            &     (0.038)         &     (0.043)         &     (0.038)         \\
-\midrule
-Mean attrition&       0.319         &       0.426         &       0.320         \\
-Children    &       3,451         &       1,821         &       3,384         \\
-\bottomrule
-\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} Each column regresses an indicator for attrition on the treatment. Each coefficient is the difference in the probability of attrition between children in that rainfall group and children in near-normal municipalities. Attrition equals 1 if the child is not in the 2009 estimation sample. The table compares moderately dry and severely dry or worse with near-normal (\ensuremath{-1<z<1}) municipalities. The sample omits children in wet municipalities (z of 1 or above). Specifically, children in the sample meet the regression sample rules in MxFLS-2 (2005). That is, they are aged 15 or younger for HAZ and BMIZ and 10 or younger for WAZ in both survey waves, have a 2005 municipality, and were not measured in MxFLS-3 before November 2009, for the same reason as in Table~\ref{tab:sumstats}. Children who aged out are not counted as attrition. There are no fixed effects or controls. Standard errors clustered by 2005 municipality are in parentheses. Wild cluster bootstrap p-values are not reported. \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
-\end{longtable}
-\endgroup
-\clearpage
-\begingroup
-\footnotesize
-\renewcommand{\arraystretch}{0.86}
-\setlength{\tabcolsep}{4pt}
-\setlength{\LTcapwidth}{\textwidth}
-\begin{longtable}{l*{3}{c}}
-\caption{Effects of the 2009 Rainfall Deficit on Attrition, Binary DID}\\
-\toprule
- & HAZ & WAZ & BMIZ\\
-            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
-\midrule
-Drought     &      -0.034         &       0.004         &      -0.027         \\
-            &     (0.032)         &     (0.034)         &     (0.032)         \\
-\midrule
-Mean attrition&       0.320         &       0.428         &       0.321         \\
-Children    &       3,582         &       1,895         &       3,511         \\
-\bottomrule
-\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} See Table~\ref{tab:oaattrrain} notes. The coefficient is the difference in the probability of attrition between children in drought and non-drought municipalities. This specification includes wet municipalities (z of 1 or above) and uses the binary drought instead of the dose groups. Drought is May--October 2009 CHIRPS rainfall below the municipality's 1981--2004 20th percentile (Shah and Steinberg 2017). \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
-\end{longtable}
-\endgroup
-\clearpage
-\begingroup
-\footnotesize
-\renewcommand{\arraystretch}{0.86}
-\setlength{\tabcolsep}{4pt}
-\setlength{\LTcapwidth}{\textwidth}
-\begin{longtable}{l*{3}{c}}
-\caption{Baseline Outcomes of Attrited and Non-Attrited Children, Discrete Dose}\\
-\toprule
- & HAZ & WAZ & BMIZ\\
-            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
-\midrule
-Attrited    &       0.074         &       0.167\sym{**} &       0.082         \\
-            &     (0.069)         &     (0.071)         &     (0.062)         \\
-\midrule
-Mean of 2005 outcome&      -0.557         &      -0.227         &       0.381         \\
-Children    &       3,451         &       1,821         &       3,384         \\
-\bottomrule
-\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} This table tests whether the children lost to attrition differ at baseline from those who stay. Each column regresses the 2005 WHO z-score on an indicator for attrition, for all children. Attrition equals 1 if the child is not in the 2009 estimation sample. The sample is as in Table~\ref{tab:oaattrrain}. The treatment does not enter. The dose and binary versions differ only in that the discrete-dose version excludes children in wet municipalities (z of 1 or above). There are no fixed effects or controls. Standard errors clustered by 2005 municipality are in parentheses. Wild cluster bootstrap p-values are not reported. \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
-\end{longtable}
-\endgroup
-\clearpage
-\begingroup
-\footnotesize
-\renewcommand{\arraystretch}{0.86}
-\setlength{\tabcolsep}{4pt}
-\setlength{\LTcapwidth}{\textwidth}
-\begin{longtable}{l*{3}{c}}
-\caption{Baseline Outcomes of Attrited and Non-Attrited Children, Binary DID}\\
-\toprule
- & HAZ & WAZ & BMIZ\\
-            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
-\midrule
-Attrited    &       0.101         &       0.188\sym{***}&       0.091         \\
-            &     (0.071)         &     (0.071)         &     (0.060)         \\
-\midrule
-Mean of 2005 outcome&      -0.565         &      -0.236         &       0.385         \\
-Children    &       3,582         &       1,895         &       3,511         \\
-\bottomrule
-\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} See Table~\ref{tab:oaattrbase} notes. This version includes children in wet municipalities. \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
-\end{longtable}
-\endgroup
-\clearpage
-\begingroup
-\footnotesize
-\renewcommand{\arraystretch}{0.86}
-\setlength{\tabcolsep}{4pt}
-\setlength{\LTcapwidth}{\textwidth}
-\begin{longtable}{l*{3}{c}}
-\caption{Baseline Outcomes of Children Lost to Attrition, Discrete Dose}\\
-\toprule
- & HAZ & WAZ & BMIZ\\
-            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
-\midrule
-Moderately dry (\ensuremath{-1.5<z\le -1})&       0.061         &      -0.196         &       0.083         \\
-            &     (0.162)         &     (0.160)         &     (0.159)         \\
-Severely dry or worse (\ensuremath{z\le -1.5})&       0.290\sym{*}  &      -0.046         &       0.073         \\
-            &     (0.152)         &     (0.131)         &     (0.134)         \\
-\midrule
-Mean of 2005 outcome&      -0.507         &      -0.131         &       0.436         \\
-Children    &       1,100         &         776         &       1,084         \\
-\bottomrule
-\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} This table tests whether the children lost to attrition from moderately dry and severely dry or worse municipalities differ at baseline from those lost from near-normal (\ensuremath{-1<z<1}) municipalities. It keeps only the children lost to attrition, without children in wet municipalities (z of 1 or above). Each column regresses their 2005 WHO z-score on the treatment. The sample is as in Table~\ref{tab:oaattrrain}. There are no fixed effects or controls. Standard errors clustered by 2005 municipality are in parentheses. Wild cluster bootstrap p-values are not reported. \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
-\end{longtable}
-\endgroup
-\clearpage
-\begingroup
-\footnotesize
-\renewcommand{\arraystretch}{0.86}
-\setlength{\tabcolsep}{4pt}
-\setlength{\LTcapwidth}{\textwidth}
-\begin{longtable}{l*{3}{c}}
-\caption{Baseline Outcomes of Children Lost to Attrition, Binary DID}\\
-\toprule
- & HAZ & WAZ & BMIZ\\
-            &\multicolumn{1}{c}{(1)}         &\multicolumn{1}{c}{(2)}         &\multicolumn{1}{c}{(3)}         \\
-\midrule
-Drought     &       0.140         &      -0.104         &       0.064         \\
-            &     (0.122)         &     (0.113)         &     (0.112)         \\
-\midrule
-Mean of 2005 outcome&      -0.496         &      -0.128         &       0.446         \\
-Children    &       1,146         &         811         &       1,128         \\
-\bottomrule
-\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} See Table~\ref{tab:oaattrlost} notes. This version compares the children lost to attrition from drought municipalities with those lost from all other municipalities, including wet ones. Drought is May--October 2009 CHIRPS rainfall below the municipality's 1981--2004 20th percentile (Shah and Steinberg 2017). \mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}}\\
 \end{longtable}
 \endgroup
 

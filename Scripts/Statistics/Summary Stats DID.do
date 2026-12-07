@@ -299,7 +299,7 @@ local age_waz "10 or younger"
 local age_bmiz "15 or younger"
 
 capture file close cnt
-* The sample size and attrition tables are their own file in Tables/Online_Appendix
+* The sample size and sample attrition tables are their own file in Tables/Online_Appendix, and the attrition tests below are in Tables/Appendix
 file open cnt using "$out_sumstats/Online_Appendix/sample_size_attrition_tables.tex", write replace
 foreach l in "\documentclass[12pt]{article}" "\usepackage[margin=1in]{geometry}" "\usepackage{booktabs}" "\usepackage{longtable}" "\usepackage{caption}" "\DeclareCaptionLabelSeparator{emdash}{---}" "\captionsetup{font=normalsize,labelfont=sc,textfont=sc,labelsep=emdash}" "\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}" "\begin{document}" {
     file write cnt `"`l'"' _n
@@ -502,7 +502,7 @@ file write cnt "children in all three waves. For children not measured in a late
 file write cnt "since MxFLS-3 interviews ran over several years. Children not in MxFLS-3 or whose birth date does not match their reported age get their last measured age plus the median gap between waves." _n
 file write cnt "This gap is `gap0509' years from 2005 to 2009 and `gap0209' years from 2002 to 2009. Among children measured in both waves, `sh0509' and `sh0209' percent of gaps are within a year of the median." _n
 file write cnt "A one-year error only matters for children near the age cutoff. This way, children who simply aged out are not counted as attrition.}\\" _n
-file write cnt "\end{longtable}" _n "\endgroup" _n
+file write cnt "\end{longtable}" _n "\endgroup" _n "\end{document}" _n
 file close cnt
 
 *******************************************************************
@@ -560,6 +560,7 @@ foreach o in haz waz bmiz {
 }
 
 * Notes
+local doc `" "\documentclass[12pt]{article}" "\usepackage[margin=1in]{geometry}" "\usepackage{booktabs}" "\usepackage{longtable}" "\usepackage{caption}" "\DeclareCaptionLabelSeparator{emdash}{---}" "\captionsetup{font=normalsize,labelfont=sc,textfont=sc,labelsep=emdash}" "\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}" "\begin{document}" "'
 local tstart `" "\clearpage" "\begingroup" "\footnotesize" "\renewcommand{\arraystretch}{0.86}" "\setlength{\tabcolsep}{4pt}" "\setlength{\LTcapwidth}{\textwidth}" "'
 local dlab `"cls_mod "Moderately dry (\ensuremath{-1.5<z\le -1})" cls_sev "Severely dry or worse (\ensuremath{z\le -1.5})" treat2009 "Drought""'
 local stars "\mbox{\sym{*}\(p<.10\), \sym{**}\(p<.05\), \sym{***}\(p<.01\).}"
@@ -573,13 +574,13 @@ local c_note "This table tests whether the children lost to attrition from moder
 local c2_note "See Table~\ref{tab:oaattrlost} notes. This version compares the children lost to attrition from drought municipalities with those lost from all other municipalities, including wet ones. Drought is May--October 2009 CHIRPS rainfall below the municipality's 1981--2004 20th percentile (Shah and Steinberg 2017)."
 
 * Table 1: Effects of the 2009 Rainfall Deficit on Attrition, discrete dose and binary DID
-esttab a1_haz a1_waz a1_bmiz using "$out_sumstats/Online_Appendix/sample_size_attrition_tables.tex", append booktabs ///
+esttab a1_haz a1_waz a1_bmiz using "$out_sumstats/Appendix/attrition_tables.tex", replace booktabs ///
     cells(b(star fmt(3)) se(par fmt(3))) star(* 0.10 ** 0.05 *** 0.01) keep(cls_mod cls_sev) varlabels(`dlab') ///
     stats(mean N, labels("Mean attrition" "Children") fmt(3 %9.0fc)) collabels(none) nomtitles numbers nonotes noobs nodepvars ///
-    prehead(`tstart' "\begin{longtable}{l*{3}{c}}" "\caption{Effects of the 2009 Rainfall Deficit on Attrition, Discrete Dose}\\" "\toprule" " & HAZ & WAZ & BMIZ\\") ///
+    prehead(`doc' `tstart' "\begin{longtable}{l*{3}{c}}" "\caption{Effects of the 2009 Rainfall Deficit on Attrition, Discrete Dose}\\" "\toprule" " & HAZ & WAZ & BMIZ\\") ///
     posthead("\midrule") prefoot("\midrule") ///
     postfoot("\bottomrule" "\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} `a_note' `fe' `stars'}\\" "\end{longtable}" "\endgroup")
-esttab a2_haz a2_waz a2_bmiz using "$out_sumstats/Online_Appendix/sample_size_attrition_tables.tex", append booktabs ///
+esttab a2_haz a2_waz a2_bmiz using "$out_sumstats/Appendix/attrition_tables.tex", append booktabs ///
     cells(b(star fmt(3)) se(par fmt(3))) star(* 0.10 ** 0.05 *** 0.01) keep(treat2009) varlabels(`dlab') ///
     stats(mean N, labels("Mean attrition" "Children") fmt(3 %9.0fc)) collabels(none) nomtitles numbers nonotes noobs nodepvars ///
     prehead(`tstart' "\begin{longtable}{l*{3}{c}}" "\caption{Effects of the 2009 Rainfall Deficit on Attrition, Binary DID}\\" "\toprule" " & HAZ & WAZ & BMIZ\\") ///
@@ -588,13 +589,13 @@ esttab a2_haz a2_waz a2_bmiz using "$out_sumstats/Online_Appendix/sample_size_at
 
 * Table 2: Baseline Outcomes of Attrited and Non-Attrited Children, test 2 (a), discrete dose and binary DID
 local blab `"`dlab' attrited "Attrited""'
-esttab b1_haz b1_waz b1_bmiz using "$out_sumstats/Online_Appendix/sample_size_attrition_tables.tex", append booktabs ///
+esttab b1_haz b1_waz b1_bmiz using "$out_sumstats/Appendix/attrition_tables.tex", append booktabs ///
     cells(b(star fmt(3)) se(par fmt(3))) star(* 0.10 ** 0.05 *** 0.01) keep(attrited) varlabels(`blab') ///
     stats(mean N, labels("Mean of 2005 outcome" "Children") fmt(3 %9.0fc)) collabels(none) nomtitles numbers nonotes noobs nodepvars ///
     prehead(`tstart' "\begin{longtable}{l*{3}{c}}" "\caption{Baseline Outcomes of Attrited and Non-Attrited Children, Discrete Dose}\\" "\toprule" " & HAZ & WAZ & BMIZ\\") ///
     posthead("\midrule") prefoot("\midrule") ///
     postfoot("\bottomrule" "\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} `b_note' `fe' `stars'}\\" "\end{longtable}" "\endgroup")
-esttab b2_haz b2_waz b2_bmiz using "$out_sumstats/Online_Appendix/sample_size_attrition_tables.tex", append booktabs ///
+esttab b2_haz b2_waz b2_bmiz using "$out_sumstats/Appendix/attrition_tables.tex", append booktabs ///
     cells(b(star fmt(3)) se(par fmt(3))) star(* 0.10 ** 0.05 *** 0.01) keep(attrited) varlabels(`blab') ///
     stats(mean N, labels("Mean of 2005 outcome" "Children") fmt(3 %9.0fc)) collabels(none) nomtitles numbers nonotes noobs nodepvars ///
     prehead(`tstart' "\begin{longtable}{l*{3}{c}}" "\caption{Baseline Outcomes of Attrited and Non-Attrited Children, Binary DID}\\" "\toprule" " & HAZ & WAZ & BMIZ\\") ///
@@ -602,13 +603,13 @@ esttab b2_haz b2_waz b2_bmiz using "$out_sumstats/Online_Appendix/sample_size_at
     postfoot("\bottomrule" "\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} `b2_note' `stars'}\\" "\end{longtable}" "\endgroup")
 
 * Table 3: Baseline Outcomes of Children Lost to Attrition, test 2 (b), discrete dose and binary DID
-esttab c1_haz c1_waz c1_bmiz using "$out_sumstats/Online_Appendix/sample_size_attrition_tables.tex", append booktabs ///
+esttab c1_haz c1_waz c1_bmiz using "$out_sumstats/Appendix/attrition_tables.tex", append booktabs ///
     cells(b(star fmt(3)) se(par fmt(3))) star(* 0.10 ** 0.05 *** 0.01) keep(cls_mod cls_sev) varlabels(`blab') ///
     stats(mean N, labels("Mean of 2005 outcome" "Children") fmt(3 %9.0fc)) collabels(none) nomtitles numbers nonotes noobs nodepvars ///
     prehead(`tstart' "\begin{longtable}{l*{3}{c}}" "\caption{Baseline Outcomes of Children Lost to Attrition, Discrete Dose}\\" "\toprule" " & HAZ & WAZ & BMIZ\\") ///
     posthead("\midrule") prefoot("\midrule") ///
     postfoot("\bottomrule" "\addlinespace[6pt]\multicolumn{4}{p{0.97\textwidth}}{\scriptsize \textit{Notes:} `c_note' `fe' `stars'}\\" "\end{longtable}" "\endgroup")
-esttab c2_haz c2_waz c2_bmiz using "$out_sumstats/Online_Appendix/sample_size_attrition_tables.tex", append booktabs ///
+esttab c2_haz c2_waz c2_bmiz using "$out_sumstats/Appendix/attrition_tables.tex", append booktabs ///
     cells(b(star fmt(3)) se(par fmt(3))) star(* 0.10 ** 0.05 *** 0.01) keep(treat2009) varlabels(`blab') ///
     stats(mean N, labels("Mean of 2005 outcome" "Children") fmt(3 %9.0fc)) collabels(none) nomtitles numbers nonotes noobs nodepvars ///
     prehead(`tstart' "\begin{longtable}{l*{3}{c}}" "\caption{Baseline Outcomes of Children Lost to Attrition, Binary DID}\\" "\toprule" " & HAZ & WAZ & BMIZ\\") ///
@@ -678,7 +679,7 @@ foreach o in bmiz haz waz {
 
     * LaTeX, creating a landscape table with two rows of 16 columns
     * The BMIZ balance table is in the appendix, and the HAZ and WAZ ones are in the online appendix
-    local file = cond("`o'" == "bmiz", "$out_sumstats/Main/balance_table.tex", "$out_sumstats/Online_Appendix/balance_table_online_appendix.tex")
+    local file = cond("`o'" == "bmiz", "$out_sumstats/Appendix/balance_table.tex", "$out_sumstats/Online_Appendix/balance_table_online_appendix.tex")
     local mode = cond("`o'" == "waz", "append", "replace")
     local doc `" "\documentclass[12pt]{article}" "\usepackage[margin=1in]{geometry}" "\usepackage{booktabs}" "\usepackage{longtable}" "\usepackage{caption}" "\usepackage{graphicx}" "\usepackage{array}" "\usepackage{pdflscape}" "\DeclareCaptionLabelSeparator{emdash}{---}" "\captionsetup{font=normalsize,labelfont=sc,textfont=sc,labelsep=emdash}" "\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}" "\begin{document}" "'
     if "`o'" == "waz" local doc ""
@@ -775,9 +776,9 @@ foreach o in bmiz haz waz {
             legend(order(1 "`lab'" 2 "Near normal") ring(0) pos(1) cols(1) region(lcolor(black) lwidth(thin)) size(medsmall) symxsize(8) keygap(1)) ///
             xtitle("Predicted chance of being `xt'", size(medium)) ytitle("Density", size(medium)) name(overlap`c', replace)
     }
-    * Exporting to Main or Online_Appendix
-    * The BMIZ overlap figure is in the main text
-    local f = cond("`o'" == "bmiz", "Main", "Online_Appendix")
+    * Exporting to Appendix or Online_Appendix
+    * The BMIZ overlap figure is in the appendix
+    local f = cond("`o'" == "bmiz", "Appendix", "Online_Appendix")
     graph combine overlap1 overlap2, rows(1) xsize(13) ysize(5) graphregion(color(white)) imargin(small)
     graph export "$out_figs/`f'/overlap_pscore_`o'.png", replace width(2600)
     restore

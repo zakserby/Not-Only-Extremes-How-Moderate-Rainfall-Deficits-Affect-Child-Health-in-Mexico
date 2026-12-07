@@ -1,78 +1,3 @@
--------------------------------------------------------------------------------
-      name:  regs_did
-       log:  /Users/zakserby/Documents/Documents (MAC)/Cornell University/Maste
-> r's Thesis/Proposal 3 Mexico OG/Output/Logs/Main/did_regs.log
-  log type:  text
- opened on:  21 Nov 2026, 15:01:19
-.     do "$scripts/Regressions/DID_Regs.do" 
-
-. *******************************************************************
-. * DID: Drought between MxFLS-2 and MxFLS-3 and child health
-. * Project: MS Thesis
-. *******************************************************************
-. 
-. clear all
-
-. set more off
-
-. 
-. *******************************************************************
-. * Directories
-. *******************************************************************
-. * The root folder is set once in 00_Master.do. If this file is run on its own
-> , the root is found by going up from Stata's working folder until the folder 
-> that has Scripts/00_Master.do
-. if "$root" == "" {
-.     local r = subinstr("`c(pwd)'", "\", "/", .)
-.     while "`r'" != "" & !fileexists("`r'/Scripts/00_Master.do") {
-  2.         local r = substr("`r'", 1, strrpos("`r'", "/") - 1)
-  3.     }
-.     global root "`r'"
-. }
-
-. global raw_mxfls     "$root/Data/Raw/MxFLS"
-
-. global raw_who       "$root/Data/Raw/WHO_reference"
-
-. global clean_mxfls   "$root/Data/Cleaned/MxFLS"
-
-. global clean_who     "$root/Data/Cleaned/WHO_zscores"
-
-. global clean_rain    "$root/Data/Cleaned/Rainfall"
-
-. global clean_banxico "$root/Data/Cleaned/Banxico"
-
-. global out_sumstats  "$root/Output/Tables"
-
-. global out_regs      "$root/Output/Regression_Estimates"
-
-. global out_logs      "$root/Output/Logs"
-
-. global out_figs      "$root/Output/Figures"
-
-. capture mkdir "$out_figs"
-
-. * Create the folders this project writes to. Note: capture skips quietly if a
->  folder already exists)
-. foreach d in "$root/Data" "$root/Data/Cleaned" "$clean_mxfls" "$clean_who" "$
-> clean_rain" "$root/Output" "$out_sumstats" "$out_regs" "$out_logs" {
-  2.     capture mkdir "`d'"
-  3. }
-
-. foreach d in "$out_regs" "$out_logs" "$out_figs" {
-  2.     foreach s in Main Appendix {
-  3.         capture mkdir "`d'/`s'"
-  4.     }
-  5. }
-
-. capture mkdir "$out_figs/Online_Appendix"
-
-. 
-. * If the master already opened the log, the capture fails quietly and the mas
-> ter keeps logging. If this file is run on its own, it opens the same log here
->  and closes it at the end, so the DID and the event study are always in the l
-> og.
-. capture log using "$out_logs/Main/did_regs.log", replace text name(regs_did)
 
 . local own_log = (_rc == 0)
 
@@ -3036,11 +2961,10 @@ file /Users/zakserby/Documents/Documents (MAC)/Cornell University/Master's Thes
 >         xtitle("Event time (wave)") ytitle("Coefficient") ///
 >         legend(order(2 "Moderately dry (-1.5 < z <= -1)" 4 "Severely dry or w
 > orse (z <= -1.5)") pos(6) row(1))
- 22.     local f = cond("`v'" == "bmiz", "Main", "Appendix")
- 23.     graph export "$out_figs/`f'/event_study_severity_`v'_all3.png", replac
-> e
- 24.     restore
- 25. }
+ 22.     graph export "$out_figs/Appendix/event_study_severity_`v'_all3.png", r
+> eplace
+ 23.     restore
+ 24. }
 
 Wild bootstrap-t, null imposed, 9999 replications, Wald test, bootstrap cluster
 > ing by cvegeo05, Webb weights:
@@ -3330,8 +3254,8 @@ Absorbed degrees of freedom:
 ------------------------------------------------------------+
 * = FE nested within cluster; treated as redundant for DoF computation
 file /Users/zakserby/Documents/Documents (MAC)/Cornell University/Master's Thes
-> is/Proposal 3 Mexico OG/Output/Figures/Main/event_study_severity_bmiz_all3.pn
-> g written in PNG format
+> is/Proposal 3 Mexico OG/Output/Figures/Appendix/event_study_severity_bmiz_all
+> 3.png written in PNG format
 
 . 
 . 
@@ -3351,19 +3275,9 @@ file /Users/zakserby/Documents/Documents (MAC)/Cornell University/Master's Thes
 . 
 . 
 . if `own_log' log close regs_did
-
-. 
-. 
-. 
-. 
-. 
-. 
-. 
-end of do-file
-.     log close regs_did
       name:  regs_did
        log:  /Users/zakserby/Documents/Documents (MAC)/Cornell University/Maste
 > r's Thesis/Proposal 3 Mexico OG/Output/Logs/Main/did_regs.log
   log type:  text
- closed on:  21 Nov 2026, 15:01:38
+ closed on:   7 Dec 2026, 09:44:08
 -------------------------------------------------------------------------------
