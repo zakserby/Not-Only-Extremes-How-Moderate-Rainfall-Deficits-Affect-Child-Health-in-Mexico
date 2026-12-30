@@ -15,7 +15,7 @@ This thesis studies how the effects of the 2009 rainfall deficit in Mexico on ch
 
 ## How to run
 
-1. Download or clone this repository.
+1. Download this repository.
 2. Open `Scripts/00_Master.do`. Double-clicking it sets Stata's working folder to `Scripts` (if Stata is already open, `cd` to the project or `Scripts` folder first). The project root is found automatically.
 3. Run it. The pipeline first cleans the three MxFLS waves (2002, 2005, 2009) and builds the DID analysis data. It then runs the summary statistics, attrition tests and balance tables, the drought map in R, and the DID, triple difference and event study regressions. Next come the continuous DID in R and the subanalyses by sex and by rural vs urban, in Stata and then R. Last, it writes the regression tables and builds the paper in R, compiled to `Paper/MS_Thesis.pdf`, `Paper/Online_Appendix.pdf` and `Paper/Results.pdf`. The continuous DID steps are the slowest because of the wild cluster bootstrap.
 
